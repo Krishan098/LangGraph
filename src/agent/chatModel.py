@@ -32,4 +32,4 @@ tavily_search=TavilySearchResults(max_results=3)
 
 search_docs=tavily_search.invoke("Find 3 active job posts and their links for the company polestar that is Driving society forward with uncompromised electric performance and progressive innovation.")
 
-print(search_docs)
+#print(search_docs)
